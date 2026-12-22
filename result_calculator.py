@@ -11,7 +11,7 @@ def test_student_pass():
 
 
 def test_student_fail():
-    result = calculate_result([80, 35, 90])
+    result = calculate_result([80, 35, 99]])
 
     assert result["total"] == 205
     assert result["average"] == pytest.approx(68.333333)
